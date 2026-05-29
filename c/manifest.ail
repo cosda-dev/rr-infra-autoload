@@ -1,0 +1,15 @@
+header:
+  id: AIL://rr.infra.autoload.manifest.v1
+  intent: DECLARE_MODULE
+  status: ACTIVE
+
+module:
+  name: rr-infra-autoload
+  role: DEP_ENGINE
+  outputs:
+    - meta.ail
+    - meta.ail.md
+    - fan-list.ail
+  contracts:
+    - "Universal decorator detect: @fan @ze @hp @rac @pay"
+    - "Deterministic FAH hashing"
